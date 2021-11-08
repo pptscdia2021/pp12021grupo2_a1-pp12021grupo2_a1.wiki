@@ -70,18 +70,18 @@ Windows 10: para instalar un paquete, usar
 Abre una terminal
 Comprueba si ya tienes instalado python tecleando:
 
-`python -version`
+`python3 -version`
 
 Si no lo tienes instalado teclea:
 
-`sudo apt-get install python`
+`sudo apt-get install python3`
 
 **Instalar pip**
 
 Abre una terminal
 Entra en la consola de python tecleando:
 
-`python`
+`python3`
 
 Comprueba que tienes pip instalado:
 
