@@ -181,5 +181,15 @@ Aplicación de integración de conceptos de las materias programación y base de
 * Funcion Delete ( )
 
 
+# Dificultades presentadas a lo largo del proyecto:
+* Conexión de Google Colab con base da datos de mysql
+https://cloud.google.com/architecture/setup-mysql
+https://colab.research.google.com/github/jedgarr99/Python/blob/master/ConectarASql.ipynb
+
+* Conexión de archivos dumps en mysql
+Instalación de librerías ([Requeriments](https://github.com/pptscdia2021/pp12021grupo2_a1-pp12021grupo2_a1/blob/master/requirements.txt))-entorno virtual con windows.
+
+
+
 
 
