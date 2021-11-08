@@ -164,7 +164,8 @@ Aplicación de integración de conceptos de las materias programación y base de
 
 
 ##  EJECUCIÓN DE CONSIGNAS
-*[Ejercicios](https://github.com/narcisoperez/8vaSemanaBase_de_Datos_070721/blob/main/08SemanaBasedeDatos_070621.ipynb) a desarrollar *implementacion de MySQL y Mongo DB
+
+*[Ejercicios](https://github.com/narcisoperez/8vaSemanaBase_de_Datos_070721/blob/main/08SemanaBasedeDatos_070621.ipynb) a desarrollar implementacion de MySQL y Mongo DB
 
 **Python - MySql**
 * Instalar pymysql para poder conectarnos desde Python
