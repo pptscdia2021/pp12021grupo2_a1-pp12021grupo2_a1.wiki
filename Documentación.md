@@ -47,7 +47,7 @@ Cómo futuros científicos de datos, es fundamental entender la forma de **manip
 * Comprender el uso de api usando YFinance e Investpy
 * Otras fuentes de datos.
 * Manipulación de archivos y tablas.
-* Programacion Orientada a objetos
+* Programación Orientada a objetos
 
 Lo primero que realizamos fue comparar valores de cotizaciones entre algunas fuentes de datos del mercado financiero. 
 
@@ -56,26 +56,26 @@ Utilizamos Webscrapping y APIS como:
 - [yFinance](https://es.finance.yahoo.com/)
 - [investPY](https://es.investing.com/)
 
-Para **Webscraping** utilizamos la libreria `BeatifulSoup` para poder obtener los datos de una tabla desde la página web de la [Bolsa de Madrid](https://www.bolsamadrid.es/esp/aspx/Mercados/Precios.aspx?indice=ESI100000000).
+Para **Webscraping** utilizamos la librería `BeatifulSoup` para poder obtener los datos de una tabla desde la página web de la [Bolsa de Madrid](https://www.bolsamadrid.es/esp/aspx/Mercados/Precios.aspx?indice=ESI100000000).
 Realizamos un `for` para recorrer la tabla (con su correspondiente `id: ctl00_Contenido_tblAcciones`) para obtener todos los datos de las Acciones.
 
 Luego, guardamos los datos en un archivo `csv` presentando los mismos en formato de tabla.
 
-Los datos de la tabla estaban como `String`, usamos `replace` para pasarlo a `float`, eliminamos los datos NaN y lo guardamos en un DataFrame para obtener la **mayor ganancia** y la **mayor pérdida** del dia.
+Los datos de la tabla estaban como `String`, usamos `replace` para pasarlo a `float`, eliminamos los datos NaN y lo guardamos en un DataFrame para obtener la **mayor ganancia** y la **mayor pérdida** del día.
 
 Realizamos un gráfico de las Ultimas Ganancias o Perdidas de las Acciones del dia.
 
 
 
-Para **yFinance** instalamos la libreria `yFinance` ya que requiere usar una API. Utilizamos `tickers` de `period` de `1d` (periodo de un dia). Utilizamos como ejemplo la Accion **BBVA** para guardar los datos en `csv`
+Para **yFinance** instalamos la librería `yFinance` ya que requiere usar una API. Utilizamos `tickers` de `period` de `1d` (periodo de un dia). Utilizamos como ejemplo la Acción **BBVA** para guardar los datos en `csv`
 
 
-Para **investPy** instalamos la libreria `investpy` ya que requiere usar una API. Utilizamos la función `get_stock_recent_data` que retorna en dataframe los valores de la acción. Los parámetros utilizados fueron: 
+Para **investPy** instalamos la librería `investpy` ya que requiere usar una API. Utilizamos la función `get_stock_recent_data` que retorna en dataframe los valores de la acción. Los parámetros utilizados fueron: 
 
 ```python 
 investpy.get_stock_recent_data(stock='bbva', country='spain', as_json=False, order='ascending', interval='Daily')
 ```
-Utilizamos como ejemplo la Accion **BBVA** para guardar los datos en `csv`
+Utilizamos como ejemplo la Acción **BBVA** para guardar los datos en `csv`
 
 ## Programación Orientada a Objetos
 ```bash
@@ -93,7 +93,7 @@ Utilizamos como ejemplo la Accion **BBVA** para guardar los datos en `csv`
 
 ```
 
-Para mejor manipulacion de los datos obtenidos de las consignas anteriores, usamos **POO**:
+Para mejor manipulación de los datos obtenidos de las consignas anteriores, usamos **POO**:
 
 Para ello, creamos los programas `POO_investpy.py`,`POO_webscrapin.py` y `POO_yFinance.py` con sus correspondientes clases como:
 ```python 
@@ -118,9 +118,9 @@ def maximos()
 ```python 
 def minimos()
 ```
-Luego realizamos los graficos comparativos en `POO_graficos.py` de Mayor Ganancia y Mayor Perdida en **barra** utilizando las tres funciones anteriores.
+Luego realizamos los gráficos comparativos en `POO_graficos.py` de Mayor Ganancia y Mayor Perdida en **barra** utilizando las tres funciones anteriores.
 
-En `main.py` importamos las funciones anteriores que retorna los DataFrame, la accion de Mayor Ganancia y Mayor Perdida del dia de cada DataFrame, sus CSV y los gráficos comparativos. Usamos de ejemplo estas tres acciones:
+En `main.py` importamos las funciones anteriores que retorna los DataFrame, la acción de Mayor Ganancia y Mayor Perdida del día de cada DataFrame, sus CSV y los gráficos comparativos. Usamos de ejemplo estas tres acciones:
 - BBVA
 - TELEFONICA
 - SANTANDER
@@ -148,7 +148,7 @@ Utilizamos la siguiente Base de Datos: [Employees](https://dev.mysql.com/doc/emp
 
 **MySql en Python**
 * Instalar pymysql para poder conectarnos desde Python
-* Realizar la conexion a la BBDD employees
+* Realizar la conexión a la BBDD employees
 ```sql
 try:
     conexion = pymysql.connect(host='localhost',
@@ -215,7 +215,7 @@ collection.update_one({"'age'": 38},
 ```sql
 index_result = db.profiles.create_index([("'age'",pymongo.ASCENDING)],unique = False)
 ```
-* Funcion Delete()
+* Función Delete()
 ```sql
 collection.delete_many({});
 ```
@@ -225,4 +225,4 @@ collection.delete_many({});
 - Realizar el gráfico
 - Conexión de Google Colab con base da datos de mysql
 * Conexión de archivos dumps en mysql
-* Instalación de librerías ([Requeriments](https://github.com/pptscdia2021/pp12021grupo2_a1-pp12021grupo2_a1/blob/master/requirements.txt))-entorno virtual con windows.
+* Instalación de librerías ([Requeriments](https://github.com/pptscdia2021/pp12021grupo2_a1-pp12021grupo2_a1/blob/master/requirements.txt))-entorno virtual con Windows.
