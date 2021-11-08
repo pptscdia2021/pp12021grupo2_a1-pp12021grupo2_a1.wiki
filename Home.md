@@ -1,19 +1,79 @@
-# Sprint 2
-## FUNDAMENTACIÓN 
-Web scraping es una técnica que emplea diferentes tecnologías para extraer datos o información de una página web. Se usa para recoger datos sin estructura y convertirlos en datos estructurados para posteriormente ser tratados en bases de datos u hojas de cálculo.
-Otra forma de obtener datos es a través de una api por intermedio de una librería.
-Cómo futuros científicos de datos, es fundamental entender la forma de manipulación de los datos para su posterior procesamiento.
+# Sprint 1
 
-## PROPÓSITOS
+El objetivo del Sprint 1 de la materia Práctica Profesionalizante fue conocer el manejo de GitHub y programas básicos en Python de operaciones matemáticas.
+
+## Objetivos
+**GitHub**:
+- Crear un repositorio
+- Sincronizar remoto y local
+- Clonar repositorio
+- Remoto y local sincronizado
+- Cargar en Project las tareas
+- Cargar el Canva en Project
+- Crear Issues de las tareas
+- Asignar issues a los intengrantes de equipo
+- Crear ramas para cada uno
+- Crear un milestone
+- Programar estructura de programa con `main`. 
+- Poner un `print` y probar.
+- Hacer un `add`,  `commit` y un `push`
+- Verificar remoto actualizado con `main.py`
+- Pasar Issue a Done 
+- Cerrar issues
+
+**Funciones**
+
+Crear un programa en Python que tendrá 3 o 4 funciones:  
+- Suma, 3 parámetros, devuelve la suma de los 3.  
+- Resta, 2 parámetros, devuelve la resta de los 2. 
+- Producto, 4 parámetros, devuelve el producto de los 4.  
+- Imprimir, 2 parámetros, texto y valor, devuelve la impresión de los valores pasados.
+ 
+
+Cada uno de los integrantes clonó el repositorio en su computadora y se realizó la creación de las ramas de acuerdo las issues asignadas.
+
+Realizamos las funciones individualmente y por último realizamos un main para poder ejecutarlo de acuerdo a las llamadas que se realicen de las funciones.
+
+# Sprint 2
+
+En el Sprint 2 el objetivo fue utilizar **Webscraping** que es una técnica que emplea diferentes tecnologías para extraer datos o información de una página web. Se usa para recoger datos sin estructura y convertirlos en datos estructurados para posteriormente ser tratados en bases de datos u hojas de cálculo.
+
+Otra forma de obtener datos es a través de una **API** por intermedio de una librería.
+
+Cómo futuros científicos de datos, es fundamental entender la forma de **manipulación de los datos** para su posterior procesamiento.
+
+## Objetivos
 * Comprender el uso de WebScraping.
 * Comprender el uso de api usando YFinance e Investpy
 * Otras fuentes de datos.
 * Manipulación de archivos y tablas.
 
-## OBJETIVOS 
-* Se desea comparar valores de cotizaciones entre algunas fuentes de datos del mercado financiero.
-* En esta oportunidad obtendremos datos de una tabla desde una página web: [Bolsa de Madrid](https://www.bolsamadrid.es/esp/aspx/Mercados/Precios.aspx?indice=ESI100000000)
-* La consigna es desarrollar aplicación en Python tomando datos de página web haciendo “WebScraping”, guardado de datos en archivo csv y presentando los datos en una tabla.
+Lo primero que realizamos fue comparar valores de cotizaciones entre algunas fuentes de datos del mercado financiero. 
+
+Utilizamos Webscrapping y APIS como:
+- [Bolsa de Madrid](https://www.bolsamadrid.es/esp/aspx/Mercados/Precios.aspx?indice=ESI100000000)
+- [yFinance](https://es.finance.yahoo.com/)
+- [investPY](https://es.investing.com/)
+
+Para **Webscraping** utilizamos la libreria `BeatifulSoup` para poder obtener los datos de una tabla desde la página web de la [Bolsa de Madrid](https://www.bolsamadrid.es/esp/aspx/Mercados/Precios.aspx?indice=ESI100000000).
+Realizamos un `for` para recorrer la tabla (con su correspondiente `id: ctl00_Contenido_tblAcciones`) para obtener todos los datos de las Acciones.
+
+Luego, guardamos los datos en un archivo `csv` presentando los mismos en formato de tabla.
+
+Los datos de la tabla estaban como `String`, usamos `replace` para pasarlo a `float`, eliminamos los datos NaN y lo guardamos en un DataFrame para obtener la **mayor ganancia** y la **mayor pérdida** del dia.
+
+Realizamos un gráfico de las Ultimas Ganancias o Perdidas de las Acciones del dia.
+
+## Dificultades
+- Pasar los valores string a float
+- Realizar el gráfico
+
+Para **yFinance** instalamos la libreria `yFinance` ya que requiere usar una API. Utilizamos `tickers` de `period` de `1d` (periodo de un dia). Utilizamos como ejemplo la Accion **BBVA** para guardar los datos en `csv`
+
+
+Para **investPy** instalamos la libreria `investpy` ya que requiere usar una API. Utilizamos la función `get_stock_recent_data` que retorna los datos mas recientes de la acción. Utilizamos como ejemplo la Accion **bbva** para guardar los datos en `csv`
+
+
 * Obtener datos via yahoo Finance usando yFinance  e Investpy.
 * Una vez tomados los datos de la bolsa, deberán identificar las 2 cotizaciones de mayor ganancia y de mayor perdida.
 * Hacer una comparativa de precios de cotización entre los dos orígenes de datos.[Actividades]( https://github.com/ISPC2020/1erProyectoPP12021))
