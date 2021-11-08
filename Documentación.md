@@ -222,7 +222,8 @@ collection.delete_many({});
 
 ## Dificultades 
 - Pasar los valores string a float
-- Realizar el gráfico
-- Conexión de Google Colab con base da datos de mysql
-* Conexión de archivos dumps en mysql
-* Instalación de librerías ([Requeriments](https://github.com/pptscdia2021/pp12021grupo2_a1-pp12021grupo2_a1/blob/master/requirements.txt))-entorno virtual con Windows.
+- Realizar los gráficos
+- Conexión de Google Colab con base de datos de mysql (SOLUCIÓN: usamos MARIADB)
+- Conexión de archivos dumps en mysql
+- Instalación de librerías ([Requeriments](https://github.com/pptscdia2021/pp12021grupo2_a1-pp12021grupo2_a1/blob/master/requirements.txt))- Entorno virtual con Windows.
+- Sincronización de distintos tickets
