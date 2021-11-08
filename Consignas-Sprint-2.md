@@ -1,6 +1,6 @@
 ##  EJECUCIÓN DE [CONSIGNAS](https://github.com/ISPC2020/1erProyectoPP12021)
 ### Bolsa de Madrid
-* Obtener cotizaciones de la bolsa de Madrid
+* Obtener cotizaciones de la Bolsa de Madrid
 * Guardar archivo CSV
 * Identificar valores de menor y mayor ganancias.
 * Graficar
