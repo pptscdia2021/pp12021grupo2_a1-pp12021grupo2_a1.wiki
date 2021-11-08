@@ -150,10 +150,9 @@ Aplicación de integración de conceptos de las materias programación y base de
 * Instalar pymysql y pymongo para poder conectarnos desde Python.
 
 ##  INSTALACIÓN
-**Python**
-**Mongo DB**
-**MySQL**
-
+* Python
+* Mongo DB 
+* MySQL
 ###  Recursos de interés
 
 **Editores de código**
