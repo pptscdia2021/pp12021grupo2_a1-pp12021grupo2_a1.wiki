@@ -192,7 +192,7 @@ https://colab.research.google.com/github/jedgarr99/Python/blob/master/ConectarAS
 
 
 * Conexión de archivos dumps en mysql
-Instalación de librerías ([Requeriments](https://github.com/pptscdia2021/pp12021grupo2_a1-pp12021grupo2_a1/blob/master/requirements.txt))-entorno virtual con windows.
+* Instalación de librerías ([Requeriments](https://github.com/pptscdia2021/pp12021grupo2_a1-pp12021grupo2_a1/blob/master/requirements.txt))-entorno virtual con windows.
 
 
 
