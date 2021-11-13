@@ -147,7 +147,7 @@ En `main.py` importamos las funciones anteriores que retorna los DataFrame, la a
 * Instalar `pymysql` y `pymongo` para poder conectarnos desde Python
 
 En este Sprint 3 aplicamos los conceptos de la materia Programación I y Base de Datos.
-Utilizamos la siguiente Base de Datos: [Employees](https://dev.mysql.com/doc/employee/en/employees-installation.ht) para poder hacer consultas en mySQL. 
+Utilizamos la siguiente Base de Datos: [Employees](https://dev.mysql.com/doc/employee/en/employees-installation.html) para poder hacer consultas en mySQL. 
 
 **MySql en Python**
 * Instalar pymysql para poder conectarnos desde Python
