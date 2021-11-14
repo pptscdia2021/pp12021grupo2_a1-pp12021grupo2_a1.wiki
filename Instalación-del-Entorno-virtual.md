@@ -22,7 +22,7 @@ Algunas herramientas para manejar virtualenvs:
 sudo apt-get install python3-pip
 ```
 ```bash
-sudo apt-get install python-virtualenv
+sudo apt-get install python3-virtualenv
 ```
 
 **Creación de los entornos virtuales**
