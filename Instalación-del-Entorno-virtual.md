@@ -1,35 +1,80 @@
-# INSTALACIÓN
-### Instalar
-* Python
-* Librerías
+# Entorno Virtual
 
-### Crear entorno virtual
-En la terminal, creamos el entorno virtual con la siguiente línea:
+Para crear el proyecto Python utilizamos un entorno virtual.
 
+Un entorno virtual es una herramienta que ayuda a mantener separadas las dependencias requeridas por diferentes proyectos al crear entornos virtuales de python aislados para ellos. Esta es una de las herramientas más importantes que utilizan la mayoría de los desarrolladores de Python.
+
+##** Creación de entornos virtuales**
+Algunas herramientas para manejar virtualenvs:
+- Virtualenv (la que vamos a utilizar)
+- Python venv (viene con python)
+- Conda
+- Pipenv
+
+**Virtualenv**
+- `virtualenv` es una herramienta para crear entornos Python aislados.                              
+- Desde Python 3.3, un subconjunto se ha integrado en la biblioteca estándar bajo el módulo `venv`.
+- Sin embargo `venv` no ofrece todas las características de `virtualenv` (por ejemplo, no puede crear entornos virtuales para otras versiones de Python).
+- Las herramientas en general como tal aún pueden preferir usar `virtualenv` por su facilidad de actualización (a través de pip), manejo unificado de diferentes versiones de Python y algunas características más avanzadas.
+
+**Debian o Ubuntu**
 ```bash
-python3 -m venv jupyter
+$ sudo apt-get install python-virtualenv
 ```
-### Activación
-Para activar el entorno virtual, ejecutamos
-
-_Windows_
-
+**Creación de los entornos virtuales**
+```bash 
+virtualenv jupyter
+```
+```bash 
+virtualenv -p /usr/bin/python3.9 jupyter
+```
 ```bash
-jupyter\Scripts\activate.bat
+virtualenv -p $(which python3.9) jupyter
 ```
 
-_Linux_
+### Activando entornos virtuales
+
+**Debian o Ubuntu**
+```bash
+virtualenv jupyter
+```
 
 ```bash
 source jupyter/bin/activate
 ```
 
-**Instalación de los paquetes necesarios**
+**Windows**
 
 ```bash
-python -m pip install -r requirements.txt
+jupyter\Scripts\activate.bat
+```
+**Recomendación**: Usar `virtualenvwrapper`
+
+## **Freezing** 
+- Luego de instalar paquetes dentro del env activado pueden listarse con `pip list`
+- Para freezar un paquete suele utilizarse 
+```bash
+pip freeze > requirements.txt
+```
+- Para instalar los paquetes congelados se usa 
+```bash 
+pip install -r requirements.txt
 ```
 
+Hay una herramienta muy interesante llamada `pipdeptree` 
+```bash 
+pip install pipdeptree
+```
+
+la cual lista las dependencias de los paquetes instalados con pip.
+
+`pipdeptree` puede hacer un requirements.txt mucho más limpio con el comando
+
+```bash 
+pipdeptree | grep -P '^\w+' > requirements.txt
+```
+
+## En Windows 
 Si da error en windows: [Más información](https://stackoverflow.com/questions/4750806/how-can-i-install-pip-on-windows#12476379)
 
  Intenta añadir al PATH la localización de pip. Prueba a meter el full path: 
@@ -41,30 +86,8 @@ Confirmar tecleando en la consola de python:
 pip import
 ```
 
-**Windows Vista:** Para que python funcione en Windows Vista tenemos que añadirlo al “path” de manera que al escribir “python” en la linea de comandos (CMD) lo reconozca. Añadir a PATH significa decirle al ordenador dónde tiene que buscar el progama python.
+**Instalar Python**
 
-**Instalar módulos python con pip**
-Teclear:
-
-```bash
-pip install <nombre_del_modulo>
-```
-
-Si da error, tecleando
-
-```bash
-C:\Python39\Scripts\pip install <nombre_del_modulo>
-```
-
-Windows 10: para instalar un paquete, usar 
-
-```bash
-py -m pip install <nombre_del_modulo>
-```
-
-
-### Instalación en Linux
-**Instalar python**
 Abre una terminal
 Comprueba si ya tienes instalado python tecleando:
 
@@ -98,4 +121,3 @@ Si no lo tienes, ejecuta:
 ```bash
 sudo apt-get install python-pip
 ```
-
